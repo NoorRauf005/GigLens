@@ -1,0 +1,20 @@
+
+# Visual Studio generated files
+.vs/
+.vscode/
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+
+# User-specific files
+*.user
+*.suo
+*.cache
+*.pdb
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
